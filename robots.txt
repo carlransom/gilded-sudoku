@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blue-rock-01f35150f.5.azurestaticapps.net/sitemap.xml
